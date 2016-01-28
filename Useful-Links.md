@@ -1,0 +1,1 @@
+<http://www.e-cartouche.ch/content_reg/cartouche/webservice/en/html/webservice_LSummary.html>
